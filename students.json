@@ -1,0 +1,28 @@
+
+[
+    {
+        "name": "Aziz Karimov",
+        "marks": 82,
+        "city": "Samarkand"
+    },
+    {
+        "name": "Madina Aliyeva",
+        "marks": 67,
+        "city": "Bukhara"
+    },
+    {
+        "name": "Jasur Tursunov",
+        "marks": 35,
+        "city": "Namangan"
+    },
+    {
+        "name": "Dilshod Ahmedov",
+        "marks": 74,
+        "city": "Tashkent"
+    },
+    {
+        "name": "Komronbek Rustamov",
+        "marks": 56,
+        "city": "Tashkent"
+    }
+]
