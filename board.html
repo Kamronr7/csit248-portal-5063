@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks Board</title>
+</head>
+<body>
+
+    <h1>Student Marks Board</h1>
+
+    <h2 id="welcome"></h2>
+    <p id="loadTime"></p>
+
+    <label for="sort">Sort by:</label>
+    <select id="sort" name="sort">
+        <option value="default">Default</option>
+        <option value="name">Name A-Z</option>
+        <option value="marks">Highest marks</option>
+    </select>
+
+    <p id="loadError"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>City</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentsTable"></tbody>
+    </table>
+
+    <button type="button" id="backButton">Back</button>
+
+</body>
+</html>
